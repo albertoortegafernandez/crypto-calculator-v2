@@ -4,7 +4,7 @@ A bilingual crypto and fiat converter that uses CoinLore v2 reference prices. Co
 
 **[Try the live calculator](https://v0-crypto-calculator.vercel.app/)**
 
-This is the public edition of a personal project by [Alberto Ortega](https://www.aortegaweb.com). The first prototype was built with assistance from v0. This edition preserves the V2 application and was prepared as a separate source snapshot. The existing Vercel deployment is maintained from the original private repository. This edition has a GitHub Actions workflow for future use and currently has no deployment or GitHub Actions runs of its own.
+This is the public edition of a personal project by [Alberto Ortega](https://www.aortegaweb.com). The first prototype was built with assistance from v0. This edition preserves the V2 application and was prepared as a separate source snapshot. The existing Vercel deployment is maintained from the original private repository. This edition has its own GitHub Actions CI pipeline, which validates linting, TypeScript, unit and integration tests, the production build, and end-to-end tests. The live application remains deployed from the original private repository.
 
 ## Features
 
